@@ -1,0 +1,11 @@
+--name:deploy jenkins artifact
+hosts:web
+tasks:
+  name:create deployment
+  file:
+    path:src/main
+    state:
+    mode:
+  name:copy artifact
+  src:
+  dest
